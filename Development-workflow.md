@@ -1,0 +1,57 @@
+The following assumes you know git. I thought the official documentation/tutorials/cheatsheets linked 
+from the [official git site](http://git-scm.com/)  were pretty good for learning.
+
+# Workflow for small changes
+You will make small changes (i.e., changes that you make over the course of a day rather than those
+that will be in development for > 1-2 days) in the eschol_prod branch, which is the default branch for our
+OJS instance (as opposed to the official PKP OJS repo from which our repo is branched.)
+
+## Make your changes locally
+Check that you're on the the eschol_prod branch on your local machine:
+		
+		git branch  		# make sure this is 'eschol_prod'
+
+In your local repo in the eschol_prod branch: hack, hack, hack...
+
+## push your change to github
+Commit your change and push it to github by executing the following:
+		
+		git commit -a -m "Type your clear and concise commit message here."
+
+Rebase your local eschol_prod branch to latest version from github:
+
+		git pull
+
+If there are conflicts: resolve, merge, commit.
+
+Push your changes to the cdlib/eschol-ojs repo on github:
+
+		git push
+
+Important Note: **In the (fairly unlikely) event that you have made changes to the eschol-pkp-lib submodule** (i.e. under eschol-ojs/lib/pkp/), make sure that y
+ou always commit  your submodule changes first, and then commit changes in the base eschol-ojs repository. Since there is a somewhat complex relationship betwee
+n the "base" (i.e. eschol-ojs) module and the submodule that allows that allows them to be tracked together. For a thorough explanation of this, see the PKP Wik
+i entry on [How to deal with the /lib/pkp submodule entry when committing changes ](http://pkp.sfu.ca/wiki/index.ph/Frequent_git_use_cases#How_to_deal_with_the_
+.2Flib.2Fpkp_submodule_entry_when_committing_changes) 
+
+##pull your change to the submit machines
+Go to the ojs repository on the submit-dev machine.
+	
+	Pull your recent changes from github by executing:
+		
+		git pull 
+		
+	Check your changes by going to the OJS dev website and/or verifying your changes directly on the
+	machine. You can also check the git log by executing:
+	
+		git log 	# your recent commit should appear at the top of the log
+
+Repeat the above steps on the submit-stg machine.
+
+When you're sure you're ready for your changes to appear on the live site, repeat the above steps on the submit prod machine.
+
+Now dev, stage and production should all be in sync with the eschol-ojs repo (eschol_prod branch) on github.
+
+# Workflow for bigger changes
+This is the same as for smaller changes except that you'll create a development branch and then merge
+your changes into the eschol_prod branch when you're ready. More detailed notes to come...
