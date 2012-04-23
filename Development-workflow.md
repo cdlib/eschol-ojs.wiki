@@ -37,12 +37,14 @@ i entry on [How to deal with the /lib/pkp submodule entry when committing change
 ##pull your change to the submit machines
 Go to the ojs repository on the submit-dev machine.
 	
-	Pull your recent changes from github by executing:
+		cd apache/htdocs/ojs
+
+Pull your recent changes from github by executing:
 		
 		git pull 
 		
-	Check your changes by going to the OJS dev website and/or verifying your changes directly on the
-	machine. You can also check the git log by executing:
+Check your changes by going to the OJS dev website and/or verifying your changes directly on the
+machine. You can also check the git log by executing:
 	
 		git log 	# your recent commit should appear at the top of the log
 
