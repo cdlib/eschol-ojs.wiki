@@ -22,6 +22,9 @@ then do a git pull
 then do a git push
 then check the logs on github
 
+then cd to ../eschol_ojs
+do a commit, pull and push there.
+
 ## push your change to github
 ### remember to push any changes to the submodule ../lib/pkp first!
 
