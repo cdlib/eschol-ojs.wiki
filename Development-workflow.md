@@ -17,11 +17,11 @@ cd to eschol_ojs/lib/pkp
 
 You must switch to eschol_prod branch first!
 
-                git checkout eschol_prod
+               git checkout eschol_prod
 
 Make your changes, then do these steps, still within the submodule:
 
-                git commit -a -m "message"***
+                git commit -a -m "message" ***
                 git pull***
                 git push
 
