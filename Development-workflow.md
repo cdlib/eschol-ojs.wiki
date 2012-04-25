@@ -56,6 +56,7 @@ Go to the ojs repository on the submit-dev machine.
 Pull your recent changes from github by executing:
 		
 		git pull 
+                git submodule update
 		
 Check your changes by going to the OJS dev website and/or verifying your changes directly on the
 machine. You can also check the git log by executing:
