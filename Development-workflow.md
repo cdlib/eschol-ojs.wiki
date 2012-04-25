@@ -14,16 +14,20 @@ Check that you're on the the eschol_prod branch on your local machine:
 In your local repo in the eschol_prod branch: hack, hack, hack...
 ### Submodule changes ###
 cd to eschol_ojs/lib/pkp
-You must switch to eschol_prod branch first!
-git checkout eschol_prod
-make your changes
-then do a git commit -a -m "message"
-then do a git pull
-then do a git push
-then check the logs on github
 
-then cd to ../eschol_ojs
-do a commit, pull and push there.
+You must switch to eschol_prod branch first!
+
+                git checkout eschol_prod
+
+Make your changes, then do these steps, still within the submodule:
+
+                git commit -a -m "message"***
+                git pull***
+                git push
+
+Check the logs on github
+
+Then cd to ../eschol_ojs and do a commit, pull and push from there.
 
 ## push your change to github
 ### remember to push any changes to the submodule ../lib/pkp first!
