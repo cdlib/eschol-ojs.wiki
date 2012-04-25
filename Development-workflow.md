@@ -15,6 +15,11 @@ In your local repo in the eschol_prod branch: hack, hack, hack...
 ### Submodule changes ###
 You must switch to eschol_prod branch first!
 git checkout eschol_prod
+make your changes
+then do a git commit -a -m "message"
+then do a git pull
+then do a git push
+then check the logs on github
 
 ## push your change to github
 ### remember to push any changes to the submodule ../lib/pkp first!
