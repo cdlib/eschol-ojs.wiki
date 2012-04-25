@@ -12,6 +12,9 @@ Check that you're on the the eschol_prod branch on your local machine:
 		git branch  		# make sure this is 'eschol_prod'
 
 In your local repo in the eschol_prod branch: hack, hack, hack...
+### Submodule changes ###
+You must switch to eschol_prod branch first!
+git checkout eschol_prod
 
 ## push your change to github
 ### remember to push any changes to the submodule ../lib/pkp first!
