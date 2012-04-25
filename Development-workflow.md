@@ -14,6 +14,8 @@ Check that you're on the the eschol_prod branch on your local machine:
 In your local repo in the eschol_prod branch: hack, hack, hack...
 
 ## push your change to github
+### remember to push any changes to the submodule ../lib/pkp first!
+
 Commit your change and push it to github by executing the following:
 		
 		git commit -a -m "Type your clear and concise commit message here."
