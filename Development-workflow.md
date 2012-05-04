@@ -11,6 +11,10 @@ Check that you're on the the eschol_prod branch on your local machine:
 		
 		git branch  		# make sure this is 'eschol_prod'
 
+Bring your code up to datee
+            
+               git pull
+
 In your local repo in the eschol_prod branch: hack, hack, hack...
 ### Submodule changes ###
 cd to eschol_ojs/lib/pkp
