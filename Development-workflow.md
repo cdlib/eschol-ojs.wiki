@@ -9,11 +9,11 @@ OJS instance (as opposed to the official PKP OJS repo from which our repo is bra
 ## Make your changes locally
 Check that you're on the the eschol_prod branch on your local machine:
 		
-		git branch  		# make sure this is 'eschol_prod'
+    git branch  		# make sure this is 'eschol_prod'
 
-Bring your code up to datee
+Bring your code up to date
             
-               git pull
+    git pull
 
 In your local repo in the eschol_prod branch: hack, hack, hack...
 ### Submodule changes ###
@@ -21,13 +21,13 @@ cd to eschol_ojs/lib/pkp
 
 You must switch to eschol_prod branch first!
 
-               git checkout eschol_prod
+    git checkout eschol_prod
 
 Make your changes, then do these steps, still within the submodule:
 
-                git commit -a -m "message" ***
-                git pull***
-                git push
+    git commit -a -m "message" ***
+    git pull***
+    git push
 
 Check the logs on github
 
@@ -38,17 +38,17 @@ Then cd to ../eschol_ojs and do a commit, pull and push from there.
 
 Commit your change and push it to github by executing the following:
 		
-		git commit -a -m "Type your clear and concise commit message here."
+    git commit -a -m "Type your clear and concise commit message here."
 
 Rebase your local eschol_prod branch to latest version from github:
 
-		git pull
+    git pull
 
 If there are conflicts: resolve, merge, commit.
 
 Push your changes to the cdlib/eschol-ojs repo on github:
 
-		git push
+    git push
 
 Important Note: **In the (fairly unlikely) event that you have made changes to the eschol-pkp-lib submodule** (i.e. under eschol-ojs/lib/pkp/), make sure that y
 ou always commit  your submodule changes first, and then commit changes in the base eschol-ojs repository. Since there is a somewhat complex relationship betwee
@@ -59,17 +59,17 @@ i entry on [How to deal with the /lib/pkp submodule entry when committing change
 ##pull your change to the submit machines
 Go to the ojs repository on the submit-dev machine.
 	
-		cd apache/htdocs/ojs
+    cd apache/htdocs/ojs
 
 Pull your recent changes from github by executing:
 		
-		git pull 
-                git submodule update
+    git pull 
+    git submodule update
 		
 Check your changes by going to the OJS dev website and/or verifying your changes directly on the
 machine. You can also check the git log by executing:
 	
-		git log 	# your recent commit should appear at the top of the log
+    git log 	# your recent commit should appear at the top of the log
 
 Repeat the above steps on the submit-stg machine.
 
@@ -79,4 +79,26 @@ Now dev, stage and production should all be in sync with the eschol-ojs repo (es
 
 # Workflow for bigger changes
 This is the same as for smaller changes except that you'll create a development branch and then merge
-your changes into the eschol_prod branch when you're ready. More detailed notes to come...
+your changes into the eschol_prod branch when you're ready.
+
+## Make your changes in a local branch
+Start a new branch:
+
+    git branch  		# make sure this is 'eschol_prod'
+    git branch yourNewBranch    # like mh_bigChanges_2012
+
+Work, work, work in your branch.
+
+    work work work
+    git commit
+    work work
+    git commit
+
+## Merge your changes into the main branch
+
+When you're satisfied with the results and are ready to put your work back into the mainline, do this:
+
+    git checkout eschol_prod
+    git merge yourNewBranch
+
+Assuming there are no conflicts, you're done with your branch. (No commit is necessary, as git merge does it for you). Continue with "push your change to github" above, as you would with regular local changes.
