@@ -101,4 +101,10 @@ When you're satisfied with the results and are ready to put your work back into 
     git checkout eschol_prod
     git merge yourNewBranch
 
-Assuming there are no conflicts, you're done with your branch. (No commit is necessary, as git merge does it for you). Continue with "push your change to github" above, as you would with regular local changes.
+Assuming there are no conflicts, your work is now in the main branch. (No commit is necessary, as git merge does it for you). To get your work onto the servers, go to "push your change to github" above, as you would with regular local changes.
+
+You can also continue developing in your branch, and then repeat the above procedure with the next batch of changes.
+
+When you're done with the branch, close it:
+
+    git branch -d yourNewBranch
