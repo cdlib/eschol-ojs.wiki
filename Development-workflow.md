@@ -90,6 +90,10 @@ Start a new branch:
              
     git branch yourNewBranch    # like mh_bigChanges_2012
 
+    git checkout yourNewBranch   # switch to your new branch. 
+ 
+    git branch                  # confirm you are on your new branch; it will have an "*" next to it
+
 Work, work, work in your branch.
 
     work work work
