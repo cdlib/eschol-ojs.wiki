@@ -85,6 +85,9 @@ your changes into the eschol_prod branch when you're ready.
 Start a new branch:
 
     git branch  		# make sure this is 'eschol_prod'
+           
+    git pull                    # bring your code up to date
+             
     git branch yourNewBranch    # like mh_bigChanges_2012
 
 Work, work, work in your branch.
