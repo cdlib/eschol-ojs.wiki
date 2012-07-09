@@ -103,6 +103,13 @@ Work, work, work in your branch.
     git add
     git commit
 
+## Push your branch to git hub
+   git push origin yourBranch  # "origin" is the name of our repository on github
+
+## Checkout your branch on dev
+ 
+ git checkout -b < new_branch > origin/< new_branch >
+
 ## Merge your changes into the main branch
 
 When you're satisfied with the results and are ready to put your work back into the mainline, do this:
