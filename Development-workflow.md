@@ -97,8 +97,10 @@ Start a new branch:
 Work, work, work in your branch.
 
     work work work
+    git add
     git commit
     work work
+    git add
     git commit
 
 ## Merge your changes into the main branch
