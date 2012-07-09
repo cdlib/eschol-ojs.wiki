@@ -116,6 +116,7 @@ Work, work, work in your branch.
 When you're satisfied with the results and are ready to put your work back into the mainline, do this:
 
     git checkout eschol_prod
+    git pull
     git merge yourNewBranch
 
 Assuming there are no conflicts, your work is now in the main branch. (No commit is necessary, as git merge does it for you). To get your work onto the servers, go to "push your change to github" above, as you would with regular local changes.
