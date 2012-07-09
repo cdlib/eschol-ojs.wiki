@@ -123,6 +123,8 @@ Assuming there are no conflicts, your work is now in the main branch. (No commit
 
 You can also continue developing in your branch, and then repeat the above procedure with the next batch of changes.
 
-When you're done with the branch, close it:
+When you're done with the branch, delete it:
 
-    git branch -d yourNewBranch
+    git branch -d yourNewBranch  # this removes it from your local development area
+
+    git push origin :some_branch # this removes it from github
