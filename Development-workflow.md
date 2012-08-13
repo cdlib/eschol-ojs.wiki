@@ -25,9 +25,9 @@ You must switch to eschol_prod branch first!
 
 Make your changes, then do these steps, still within the submodule:
 
-    git commit -a -m "message" ***
-    git pull***
-    git push
+    git commit -a -m "message"   # stage and commit your changes
+    git pull                     # pull any updates from github. If there are any conflicts, resolve them...
+    git push                     # push your changes to github
 
 Check the logs on github
 
@@ -103,13 +103,14 @@ Work, work, work in your branch.
     git add
     git commit
 
-## Push your branch to git hub
+## Push your branch to github
 
     git push origin yourBranch  # "origin" is the name of our repository on github
 
 ## Checkout your branch on dev
- 
-   git checkout -b < new_branch > origin/< new_branch >
+
+    git pull                    # this should pull in yourBranch along with any other updates
+    git checkout yourBranch     # switch to yourBranch. Changes can now be demoed and tested on the dev machine
 
 ## Merge your changes into the main branch
 
