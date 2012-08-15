@@ -1,6 +1,8 @@
 The following assumes you know git. I thought the official documentation/tutorials/cheatsheets linked 
 from the [official git site](http://git-scm.com/)  were pretty good for learning.
 
+Recommended resource for clarifying and solidifying your understanding of git: Mark Lodato's [Visual Git Reference](http://marklodato.github.com/visual-git-guide/index-en.html).
+
 # Workflow for small changes
 You will make small changes (i.e., changes that you make over the course of a day rather than those
 that will be in development for > 1-2 days) in the eschol_prod branch, which is the default branch for our
