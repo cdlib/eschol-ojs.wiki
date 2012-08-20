@@ -63,6 +63,10 @@ Go to the ojs repository on the submit-dev machine.
 	
     cd apache/htdocs/ojs
 
+Check that you're on the the eschol_prod branch:
+		
+    git branch  		# make sure this is 'eschol_prod'
+
 Pull your recent changes from github by executing:
 		
     git pull 
