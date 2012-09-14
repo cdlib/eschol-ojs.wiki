@@ -25,3 +25,6 @@ click on tags
 get the TAG name of the release you want
 subi:lib/pkp% git fetch pkp_origin #get the code)
 subi:subi:lib/pkp% git merge [TAG] #merges the code 
+subi:subi:lib/pkp% git status #shows the list of actions
+subi:subi:lib/pkp% git diff
+subi:subi:lib/pkp% git mergetool
