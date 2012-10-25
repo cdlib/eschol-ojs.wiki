@@ -19,7 +19,7 @@ If the version you want has not yet been checked out as a local branch, then do 
 
 OK, so now you have checked out a given version of the OJS code.
 
-## Make sure the pkp-lib submodule is at the right commit
+## Make sure the pkp-lib submodule is also at the right commit
 
 In the superrepository (ojs):
 
@@ -43,7 +43,23 @@ This tells me that for the current commit in ojs, there is a "pointer" registere
 
 The discrepancy/change previously seen for lib/pkp should now be gone.
 
-##  
+## Apply your patch to this version, test
+
+Details coming...
+
+## Create a patch, issue a pull request to pkp
+
+Details coming...
+
+## Revert back to the eschol line of code
+
+To get back to the eschol_prod branch, cd into the ojs repository, and do the following:
+
+    git checkout eschol_prod
+    git update submodule
+
+That should be it.
+    
     
 
 
