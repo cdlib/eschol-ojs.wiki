@@ -107,13 +107,11 @@ For example for the change described above:
 
 Point a browser to the repo you just pushed to on github. For this example, the URL is [https://github.com/cdlib/eschol-ojs](https://github.com/cdlib/eschol-ojs). 
 
-Make sure you're on the correct branch, i.e. the one in which the change you want to submit is located (in this case, ojs-stable-2_4).
+Make sure you're on the correct branch, i.e. the one in which the change you want to submit is located (in this case, ojs-stable-2_4). There's a branch dropdown menu just above your repo name, top left.
 
-Navigate to the commit in question.
+Navigate to the commit in question. You can get there by clicking the "commits" tab, which will show you a log of commits for that branch. Find your commit and click on it.
 
-Click on "Pull Request".
-
-Fill in the parameters.
+From the commit page, click on "Pull Request" at the top right. Select the relevant parameters. Provide a brief description for PKP.
 
 Click on "Send Pull Request".
 
