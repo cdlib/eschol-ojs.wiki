@@ -72,7 +72,7 @@ As [described here](http://pkp.sfu.ca/wiki/index.php/Frequent_git_use_cases#Work
 
     *7984* Show archived items on author home pages
 
-(Note git commit -amend lets you modify the commit message to include PKP bug Numbers.  Use carefully.)
+Use [git commit --amend](http://git-scm.com/book/en/Git-Basics-Undoing-Things) to make any changes, including renaming the commit.
 
 If there isn't an existing entry in PKP's Bugzilla, create one. For example: [http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984](http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984). Include a clear description of the issue and a link to any related forum posts.
 
