@@ -83,11 +83,12 @@ Other general guidelines for getting your code ready to contribute:
 * Get rid of any extraneous comments that may not be useful to the larger community.
 * (In general, declutter the commit and keep in line with PKP's coding conventions.)
 
-Again, you can use [git commit --amend](http://git-scm.com/book/en/Git-Basics-Undoing-Things) to fix your commit. (Git has a number of powerful tools for wrangling your commit history, but let's not get into the details here.)
+Again, you can use [git commit --amend](http://git-scm.com/book/en/Git-Basics-Undoing-Things) to fix your commit. (Git has other powerful tools for wrangling your commit history as necessary, but let's not get into the details here.)
 
 Of course, ideally you've already followed all of these conventions during development, but just in case :-)
 
-## Push commit to github
+## Push commit to your account on github
+
 Once you are satisfied with your commit, push it up to your account on github. You'll be issuing the pull request from there. (You could ostensibly do this without using github, but this seems easiest).
 
 For example for the change described above:
@@ -102,15 +103,19 @@ For example for the change described above:
     
 ## Issue a pull request to PKP
 
-Point a browser to your account on github. 
+Point a browser to the repo you just pushed to on github. For this example, the URL is [https://github.com/cdlib/eschol-ojs](https://github.com/cdlib/eschol-ojs). 
 
-Now on github make sure we're on ojs-stable-2_4
+Make sure you're on the correct branch, i.e. the one in which the change you want to submit is located (in this case, ojs-stable-2_4).
 
-Click on "Pull Request"
+Navigate to the commit in question.
 
-Push into their ojs-stable-2_4
+Click on "Pull Request".
 
-Click on "Send Pull Request"
+Fill in the parameters.
+
+Click on "Send Pull Request".
+
+## Based on PKP feedback, make changes to commit and reissue pull request. Rinse and repeat until your code is accepted (or not, as the case may be).
 
 ## Revert back to the eschol line of code
 
