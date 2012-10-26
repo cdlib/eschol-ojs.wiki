@@ -43,8 +43,23 @@ This tells me that for the current commit in ojs, there is a "pointer" registere
 
 The discrepancy/change previously seen for lib/pkp should now be gone.
 
-## Apply your patch to this version, test.  This is where cherry picking comes in
-Find your fix.  Go into the directory on github.  Click on the sha1 for that commit to see the specific changes.
+## Apply your change to this version, test.
+Find your fix
+
+    $ git branch
+    $ git checkout eschol_prod    # checkout the branch where your change exists
+    $ git log                     # find the commit containing your change; copy the beginning of the SHA1
+    [...]
+    commit d234ad062e27acf947421c906ad5d08327d03c42
+    Author: Lisa Schiff <lisa.schiff@ucop.edu>
+    Date:   Mon Jul 9 14:09:19 2012 -0700
+    [...]
+    $ git checkout ojs-stable-2_4
+    $ git cherry-pick d234ad062e27ac
+    
+
+    *7984* Show archived items on author home pages
+Go into the directory on github.  Click on the sha1 for that commit to see the specific changes.
 Make sure the commit message is in sync with the Pivotal Tracker story title.
 Get the commit you want.
 check your branch, just to be sure
@@ -103,6 +118,5 @@ So let's update the submodule to be on the right commit again:
     nothing to commit (working directory clean)
     
     
-
 
 
