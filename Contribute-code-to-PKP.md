@@ -1,8 +1,12 @@
-I want contribute code I've implemented in eschol_ojs back to the official pkp ojs repository (https://github.com/pkp/ojs). Before I do that, I want to make sure that the code works against the official PKP code.
+I want contribute code I've implemented in eschol_ojs back to the official pkp ojs repository (https://github.com/pkp/ojs). The following outlines the process for doing this.
 
-So I need to checkout OJS 2.4, for example, and test against it. This may not be necessary in your environment if you are in sync with the official PKP OJS repo. If this is you, then you can skip down to the 'Tidy up your commit as necessary' section. Otherwise:
+## Test against the current official PKP code 
 
-## Checkout the version (tagged commit) you want to test against
+Before I contribute my code, I want to make sure that it works against the official PKP code.
+
+So I need to checkout OJS 2.4, for example, and test against it. Note: testing may not be necessary in your environment if you are in sync with the official PKP OJS repo. If this is you, then you can skip down to the "Tidy up your commit as necessary" section. Otherwise:
+
+### Checkout the version (tagged commit) you want to test against
 
 From within the ojs repository in a dev installation, list the current local branches:
 
@@ -19,7 +23,7 @@ If the version you want has not yet been checked out as a local branch, then do 
 
 OK, so now you have checked out a given version of the OJS code.
 
-## Make sure the pkp-lib submodule is also at the right commit
+### Make sure the pkp-lib submodule is also at the right commit
 
 In the superrepository (ojs):
 
@@ -43,8 +47,9 @@ This tells me that for the current commit in ojs, there is a "pointer" registere
 
 The discrepancy/change previously seen for lib/pkp should now be gone.
 
-## Apply your change to this version, test.
-### Find your fix and copy the (beginning of) the SHA1 hash for that commit. 
+### Find and copy the SHA1 of your commit
+
+Find your fix and copy the (beginning of) the SHA1 hash for that commit. 
 
 You can find your SHA1 in a couple of different ways. The simplest is probably from within your repo on the command line. For example: 
 
