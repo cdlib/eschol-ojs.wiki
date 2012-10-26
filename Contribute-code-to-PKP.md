@@ -43,13 +43,21 @@ This tells me that for the current commit in ojs, there is a "pointer" registere
 
 The discrepancy/change previously seen for lib/pkp should now be gone.
 
-## Apply your patch to this version, test
+## Apply your patch to this version, test.  This is where cherry picking comes in
+Find your fix.  Go into the directory on github.  Click on the sha1 for that commit to see the specific changes.
+Make sure the commit message is in sync with the Pivotal Tracker story title.
+Get the commit you want.
+check your branch, just to be sure
 
-Details coming...
+git branch  #ojs-stable-2_4
+git cherry-pick [sha1]
 
-## Create a patch, issue a pull request to pkp
+Test to make sure things work.
 
-Details coming...
+## Issue a pull request to pkp
+Go to Github cdlib/eschol-ojs
+If there is no bugzilla bug, create one.  The bug number needs to be included in the pull request
+
 
 ## Revert back to the eschol line of code
 
