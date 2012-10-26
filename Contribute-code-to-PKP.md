@@ -57,6 +57,8 @@ Test to make sure things work.
 ## Issue a pull request to pkp
 Go to Github cdlib/eschol-ojs
 If there is no bugzilla bug, create one.  The bug number needs to be included in the pull request
+If there is a link to a forum post, include that in the bug.
+(Note git commit -amend lets you modify the commit message to include PKP bug Numbers.  Use carefully.)
 
 
 ## Revert back to the eschol line of code
