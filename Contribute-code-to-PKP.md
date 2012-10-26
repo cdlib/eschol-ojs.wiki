@@ -2,7 +2,7 @@ I want contribute code I've implemented in eschol_ojs back to the official pkp o
 
 So I need to checkout OJS 2.4, for example, and test against it. Here's how:
 
-## Checkout the version (tagged commit) you want
+## Checkout the version (tagged commit) you want to test against
 
 From within the ojs repository in a dev installation, list the current local branches:
 
@@ -115,7 +115,11 @@ Fill in the parameters.
 
 Click on "Send Pull Request".
 
-## Based on PKP feedback, make changes to commit and reissue pull request. Rinse and repeat until your code is accepted (or not, as the case may be).
+## Based on PKP feedback, make changes to commit and reissue pull request.
+
+If your code was perfect, then it might be cheerfully accepted into the codebase. If not, you may get some feedback from PKP asking for changes before they will pull in your changes. If this is the case, then amend your commit using [git commit --amend](http://git-scm.com/book/en/Git-Basics-Undoing-Things) or another tool/method.
+
+Then, once again, push the commit back up to your local github, navigate to the commit, and issue a pull request (same process as above).
 
 ## Revert back to the eschol line of code
 
