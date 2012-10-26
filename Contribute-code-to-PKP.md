@@ -64,10 +64,14 @@ Push the modified branch
 
     $ git push origin ojs-stable-2_4 (origin in our case is eschol-ojs (git remote -v shows you your origin))
 
-now on github make sure we're on ojs-stable-2_4
+Now on github make sure we're on ojs-stable-2_4
+
 Click on "Pull Request"
+
 Push into their ojs-stable-2_4
+
 Put the bug # and description into the comment
+
 Click on "Send Pull Request"
 
 ## Revert back to the eschol line of code
