@@ -66,18 +66,35 @@ Now, apply the commit you just identified to your local ojs-stable-2_4 branch (s
     
 Test to make sure things work.
 
-### Tidy up your commit as necessary
+## Tidy up your commit as necessary
 
 As [described here](http://pkp.sfu.ca/wiki/index.php/Frequent_git_use_cases#Working_on_BugZilla_Bugs), PKP has certain naming conventions for commits that you should play nice and follow. In particular, include the Bugzilla # between asterisks in your commit message, e.g.:
 
     *7984* Show archived items on author home pages
 
-If there isn't an existing entry in PKP's Bugzilla, create one. For example: [http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984](http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984)
+If there isn't an existing entry in PKP's Bugzilla, create one. For example: [http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984](http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984). Include a clear description of the issue and a link to any related forum posts.
 
+We use Pivotal Tracker at CDL, so we also try to keep the commit message identical to the PT story name, and we'll start adding the PKP Bugzilla # to PT as well.
+
+Of course, ideally you've already followed all of these conventions during development, but just in case :-)
+
+## Push commit to github
+Once you are satisfied with your commit, push it up to your account on github, since we'll be issuing the pull request from there. (You could ostensibly do this without using github, but this seems easiest).
+
+For example for the change described above:
+    $ git remote -v                    # check what you have configured as remotes (optional)
+    origin	git@github.com:cdlib/eschol-ojs.git (fetch)
+    origin	git@github.com:cdlib/eschol-ojs.git (push)
+    pkp_origin	git@github.com:pkp/ojs.git (fetch)
+    pkp_origin	git@github.com:pkp/ojs.git (push)
+
+    $ git push origin ojs-stable-2_4   # push branch up to github
+
+    
 ## Issue a pull request to PKP
+
 Go to Github cdlib/eschol-ojs
-If there is no bugzilla bug, create one.  The bug number needs to be included in the pull request
-If there is a link to a forum post, include that in the bug.
+
 (Note git commit -amend lets you modify the commit message to include PKP bug Numbers.  Use carefully.)
 
 Push the modified branch
