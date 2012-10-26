@@ -1,4 +1,4 @@
-I want contribute code I've implemented in eschol_ojs back to the official pkp ojs repository (https://. Before I do that, I want to make sure that the code works against their code. 
+I want contribute code I've implemented in eschol_ojs back to the official pkp ojs repository (https://. Before I do that, I want to make sure that the code works against the official PKP code. 
 
 So I need to checkout OJS 2.4, for example, and test against it. Here's how:
 
@@ -54,9 +54,14 @@ Find your fix
     Author: Lisa Schiff <lisa.schiff@ucop.edu>
     Date:   Mon Jul 9 14:09:19 2012 -0700
     [...]
+
+Apply the commit you just identified to your local ojs-stable-2_4 branch (see above for how to check out this version of the code).
+
     $ git checkout ojs-stable-2_4
-    $ git cherry-pick d234ad062e27ac
+    $ git cherry-pick d234ad062e27ac # you may have conflicts that need merging
     
+### If necessary, tidy up the commit.
+
 
     *7984* Show archived items on author home pages
 Go into the directory on github.  Click on the sha1 for that commit to see the specific changes.
