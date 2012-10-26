@@ -99,6 +99,7 @@ For example for the change described above:
     pkp_origin	git@github.com:pkp/ojs.git (fetch)
     pkp_origin	git@github.com:pkp/ojs.git (push)
 
+    [this gets tricky. filling in details on how to manage these changes...]
     $ git push origin ojs-stable-2_4   # push the 'ojs-stable-2_4' branch to 'origin'
     
 ## Issue a pull request to PKP
