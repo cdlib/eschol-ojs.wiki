@@ -72,18 +72,26 @@ As [described here](http://pkp.sfu.ca/wiki/index.php/Frequent_git_use_cases#Work
 
     *7984* Show archived items on author home pages
 
-Use [git commit --amend](http://git-scm.com/book/en/Git-Basics-Undoing-Things) to make any changes, including renaming the commit.
+Use [git commit --amend](http://git-scm.com/book/en/Git-Basics-Undoing-Things) to make any changes, including modifying the message.
 
 If there isn't an existing entry in PKP's Bugzilla, create one. For example: [http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984](http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984). Include a clear description of the issue and a link to any related forum posts.
 
 We use Pivotal Tracker at CDL, so we also try to keep the commit message identical to the PT story name, and we'll start adding the PKP Bugzilla # to PT as well.
 
+Other general guidelines for getting your code ready to contribute:
+* Get rid of any extraneous whitespace that may have been added inadvertently.
+* Get rid of any extraneous comments that may not be useful to the larger community.
+* (In general, declutter the commit and keep in line with PKP's coding conventions.)
+
+Again, you can use [git commit --amend](http://git-scm.com/book/en/Git-Basics-Undoing-Things) to fix your commit. (Git has a number of powerful tools for wrangling your commit history, but let's not get into the details here.)
+
 Of course, ideally you've already followed all of these conventions during development, but just in case :-)
 
 ## Push commit to github
-Once you are satisfied with your commit, push it up to your account on github. We'll be issuing the pull request from there. (You could ostensibly do this without using github, but this seems easiest).
+Once you are satisfied with your commit, push it up to your account on github. You'll be issuing the pull request from there. (You could ostensibly do this without using github, but this seems easiest).
 
 For example for the change described above:
+
     $ git remote -v                    # check what you have configured as remotes (optional)
     origin	git@github.com:cdlib/eschol-ojs.git (fetch)
     origin	git@github.com:cdlib/eschol-ojs.git (push)
