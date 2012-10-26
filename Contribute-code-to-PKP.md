@@ -4,7 +4,7 @@ I want contribute code I've implemented in eschol_ojs back to the official pkp o
 
 Before I contribute my code, I want to make sure that it works against the official PKP code.
 
-So I need to checkout OJS 2.4, for example, and test against it. Note: testing may not be necessary in your environment if you are in sync with the official PKP OJS repo. If this is you, then you can skip down to the "Tidy up your commit as necessary" section. Otherwise:
+So I need to checkout OJS 2.4, for example, and test against it. Note: this may not be necessary in your environment if you are in sync with the official PKP OJS repo. If this is you, then you can skip down to the "Tidy up your commit as necessary" section. Otherwise:
 
 ### Checkout the version (tagged commit) you want to test against
 
