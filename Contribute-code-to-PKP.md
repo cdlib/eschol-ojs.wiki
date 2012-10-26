@@ -49,8 +49,8 @@ Make sure the commit message is in sync with the Pivotal Tracker story title.
 Get the commit you want.
 check your branch, just to be sure
 
-git branch  #ojs-stable-2_4
-git cherry-pick [sha1]
+    $ git branch  #ojs-stable-2_4
+    $ git cherry-pick [sha1]
 
 Test to make sure things work.
 
@@ -62,7 +62,7 @@ If there is a link to a forum post, include that in the bug.
 
 Push the modified branch
 
-git push origin ojs-stable-2_4 (origin in our case is eschol-ojs (git remote -v shows you your origin))
+    $ git push origin ojs-stable-2_4 (origin in our case is eschol-ojs (git remote -v shows you your origin))
 
 now on github make sure we're on ojs-stable-2_4
 Click on "Pull Request"
