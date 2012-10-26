@@ -99,7 +99,6 @@ For example for the change described above:
     pkp_origin	git@github.com:pkp/ojs.git (fetch)
     pkp_origin	git@github.com:pkp/ojs.git (push)
 
-    [this gets tricky. filling in details on how to manage these changes...]
     $ git push origin ojs-stable-2_4   # push the 'ojs-stable-2_4' branch to 'origin'
     
 ## Issue a pull request to PKP
@@ -120,7 +119,9 @@ Click on "Send Pull Request".
 
 If your code was perfect, then it might be cheerfully accepted into the codebase. If not, you may get some feedback from PKP asking for changes before they will pull in your changes. If this is the case, then amend your commit using [git commit --amend](http://git-scm.com/book/en/Git-Basics-Undoing-Things) or another tool/method.
 
-Then, once again, push the commit back up to your local github, navigate to the commit, and issue a pull request (same process as above).
+Then, once again, push the commit back up to your local github, navigate to the commit, and issue a pull request. [this gets tricky. filling in details on how to manage these changes. I think this is where we want to rebase our commits rather than merge in order to keep the history clean. Still need to think this through...]
+
+Once PKP has merged in your commit, you'll get an email notification from github (if you have those set up, which I think is the default). Also, if you included the Bugzilla # in your commit message, then you should see a link to the commit appear in the Bugzilla entry.
 
 ## Revert back to the eschol line of code
 
