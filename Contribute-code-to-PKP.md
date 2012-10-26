@@ -44,7 +44,9 @@ This tells me that for the current commit in ojs, there is a "pointer" registere
 The discrepancy/change previously seen for lib/pkp should now be gone.
 
 ## Apply your change to this version, test.
-Find your fix and copy the (beginning of) the SHA1 hash for that commit. You can find your SHA1 in a couple of different ways. The simplest is probably from within your repo on the command line. For example: 
+### Find your fix and copy the (beginning of) the SHA1 hash for that commit. 
+
+You can find your SHA1 in a couple of different ways. The simplest is probably from within your repo on the command line. For example: 
 
     $ git branch
     $ git checkout eschol_prod    # checkout the branch where your change exists
@@ -57,24 +59,20 @@ Find your fix and copy the (beginning of) the SHA1 hash for that commit. You can
 
 Github is also pretty nice for finding commits. Either way, what you want is to find the SHA1 in question.
 
-Now, apply the commit you just identified to your local ojs-stable-2_4 branch (see above for how to check out this version of the code).
+Now, apply the commit you just identified to your local ojs-stable-2_4 branch (see above for how to checkout a given version of the code into a local branch, if you haven't already).
 
     $ git checkout ojs-stable-2_4
     $ git cherry-pick d234ad062e27ac # you may have conflicts that need merging
     
-### If necessary, tidy up the commit.
+Test to make sure things work.
 
+### Tidy up your commit as necessary
+
+As [described here](http://pkp.sfu.ca/wiki/index.php/Frequent_git_use_cases#Working_on_BugZilla_Bugs), PKP has certain naming conventions for commits that you should play nice and follow. In particular, include the Bugzilla # between asterisks in your commit message, e.g.:
 
     *7984* Show archived items on author home pages
-Go into the directory on github.  Click on the sha1 for that commit to see the specific changes.
-Make sure the commit message is in sync with the Pivotal Tracker story title.
-Get the commit you want.
-check your branch, just to be sure
 
-    $ git branch  #ojs-stable-2_4
-    $ git cherry-pick [sha1]
-
-Test to make sure things work.
+If there isn't an existing entry in PKP's Bugzilla, create one. For example: [http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984](http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984)
 
 ## Issue a pull request to PKP
 Go to Github cdlib/eschol-ojs
@@ -125,5 +123,3 @@ So let's update the submodule to be on the right commit again:
     nothing to commit (working directory clean)
     
     
-
-
