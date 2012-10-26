@@ -72,6 +72,8 @@ As [described here](http://pkp.sfu.ca/wiki/index.php/Frequent_git_use_cases#Work
 
     *7984* Show archived items on author home pages
 
+(Note git commit -amend lets you modify the commit message to include PKP bug Numbers.  Use carefully.)
+
 If there isn't an existing entry in PKP's Bugzilla, create one. For example: [http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984](http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984). Include a clear description of the issue and a link to any related forum posts.
 
 We use Pivotal Tracker at CDL, so we also try to keep the commit message identical to the PT story name, and we'll start adding the PKP Bugzilla # to PT as well.
@@ -79,7 +81,7 @@ We use Pivotal Tracker at CDL, so we also try to keep the commit message identic
 Of course, ideally you've already followed all of these conventions during development, but just in case :-)
 
 ## Push commit to github
-Once you are satisfied with your commit, push it up to your account on github, since we'll be issuing the pull request from there. (You could ostensibly do this without using github, but this seems easiest).
+Once you are satisfied with your commit, push it up to your account on github. We'll be issuing the pull request from there. (You could ostensibly do this without using github, but this seems easiest).
 
 For example for the change described above:
     $ git remote -v                    # check what you have configured as remotes (optional)
@@ -88,26 +90,17 @@ For example for the change described above:
     pkp_origin	git@github.com:pkp/ojs.git (fetch)
     pkp_origin	git@github.com:pkp/ojs.git (push)
 
-    $ git push origin ojs-stable-2_4   # push branch up to github
-
+    $ git push origin ojs-stable-2_4   # push the 'ojs-stable-2_4' branch to 'origin'
     
 ## Issue a pull request to PKP
 
-Go to Github cdlib/eschol-ojs
-
-(Note git commit -amend lets you modify the commit message to include PKP bug Numbers.  Use carefully.)
-
-Push the modified branch
-
-    $ git push origin ojs-stable-2_4 (origin in our case is eschol-ojs (git remote -v shows you your origin))
+Point a browser to your account on github. 
 
 Now on github make sure we're on ojs-stable-2_4
 
 Click on "Pull Request"
 
 Push into their ojs-stable-2_4
-
-Put the bug # and description into the comment
 
 Click on "Send Pull Request"
 
