@@ -1,4 +1,4 @@
-I want contribute code I've implemented in eschol_ojs back to the official pkp ojs repository (https://github.com/pkp/ojs). The following outlines the process for doing this.
+I want to contribute code I've implemented in eschol_ojs back to the official pkp ojs repository (https://github.com/pkp/ojs). The following outlines the process for doing this.
 
 ## Test against the current official PKP code 
 
