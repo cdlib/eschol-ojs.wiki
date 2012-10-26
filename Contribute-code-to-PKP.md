@@ -54,12 +54,21 @@ git cherry-pick [sha1]
 
 Test to make sure things work.
 
-## Issue a pull request to pkp
+## Issue a pull request to PKP
 Go to Github cdlib/eschol-ojs
 If there is no bugzilla bug, create one.  The bug number needs to be included in the pull request
 If there is a link to a forum post, include that in the bug.
 (Note git commit -amend lets you modify the commit message to include PKP bug Numbers.  Use carefully.)
 
+Push the modified branch
+
+git push origin ojs-stable-2_4 (origin in our case is eschol-ojs (git remote -v shows you your origin))
+
+now on github make sure we're on ojs-stable-2_4
+Click on "Pull Request"
+Push into their ojs-stable-2_4
+Put the bug # and description into the comment
+Click on "Send Pull Request"
 
 ## Revert back to the eschol line of code
 
