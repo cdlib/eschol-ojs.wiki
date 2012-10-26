@@ -44,7 +44,7 @@ This tells me that for the current commit in ojs, there is a "pointer" registere
 The discrepancy/change previously seen for lib/pkp should now be gone.
 
 ## Apply your change to this version, test.
-Find your fix
+Find your fix and copy the (beginning of) the SHA1 hash for that commit. You can find your SHA1 in a couple of different ways. The simplest is probably from within your repo on the command line. For example: 
 
     $ git branch
     $ git checkout eschol_prod    # checkout the branch where your change exists
@@ -55,7 +55,9 @@ Find your fix
     Date:   Mon Jul 9 14:09:19 2012 -0700
     [...]
 
-Apply the commit you just identified to your local ojs-stable-2_4 branch (see above for how to check out this version of the code).
+Github is also pretty nice for finding commits. Either way, what you want is to find the SHA1 in question.
+
+Now, apply the commit you just identified to your local ojs-stable-2_4 branch (see above for how to check out this version of the code).
 
     $ git checkout ojs-stable-2_4
     $ git cherry-pick d234ad062e27ac # you may have conflicts that need merging
