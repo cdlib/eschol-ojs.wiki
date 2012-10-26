@@ -1,6 +1,6 @@
 I want contribute code I've implemented in eschol_ojs back to the official pkp ojs repository (https://github.com/pkp/ojs). Before I do that, I want to make sure that the code works against the official PKP code.
 
-So I need to checkout OJS 2.4, for example, and test against it. (This may not be necessary in your environment if you are in sync with the official PKP OJS repo. If this is you, then you can skip down to the 'Tidy up your commit as necessary' section). Here's how:
+So I need to checkout OJS 2.4, for example, and test against it. This may not be necessary in your environment if you are in sync with the official PKP OJS repo. If this is you, then you can skip down to the 'Tidy up your commit as necessary' section. Otherwise:
 
 ## Checkout the version (tagged commit) you want to test against
 
@@ -59,11 +59,13 @@ You can find your SHA1 in a couple of different ways. The simplest is probably f
 
 Github is also pretty nice for finding commits. Either way, what you want is to find the SHA1 in question.
 
+### Apply the commit using cherry-pick
 Now, apply the commit you just identified to your local ojs-stable-2_4 branch (see above for how to checkout a given version of the code into a local branch, if you haven't already).
 
     $ git checkout ojs-stable-2_4
     $ git cherry-pick d234ad062e27ac # you may have conflicts that need merging
-    
+
+### Test   
 Test to make sure things work.
 
 ## Tidy up your commit as necessary
@@ -76,7 +78,7 @@ Use [git commit --amend](http://git-scm.com/book/en/Git-Basics-Undoing-Things) t
 
 If there isn't an existing entry in PKP's Bugzilla, create one. For example: [http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984](http://pkp.sfu.ca/bugzilla/show_bug.cgi?id=7984). Include a clear description of the issue and a link to any related forum posts.
 
-We use Pivotal Tracker at CDL, so we also try to keep the commit message identical to the PT story name, and we'll start adding the PKP Bugzilla # to PT as well.
+We use Pivotal Tracker at CDL, so we also try to keep the commit message identical to the PT story name, and add the PKP Bugzilla # to PT as well.
 
 Other general guidelines for getting your code ready to contribute:
 * Get rid of any extraneous whitespace that may have been added inadvertently.
