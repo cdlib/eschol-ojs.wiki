@@ -14,12 +14,12 @@ From within the ojs repository in a dev installation, list the current local bra
 
 If the version you want to switch to has already been checked out as a branch, great. Switch to it:
 
-    $ git checkout ojs-stable-2_4
+    $ git checkout pkp_ojs-stable-2_4
 
 If the version you want has not yet been checked out as a local branch, then do that now:
 
     $ git branch -a                                                # list all of the local and remote branches
-    $ git checkout -b ojs-stable-2_4 pkp-origin/ojs-stable-2_4     # for example
+    $ git checkout -b pkp_ojs-stable-2_4 pkp-origin/ojs-stable-2_4     # for example
 
 OK, so now you have checked out a given version of the OJS code.
 
@@ -65,9 +65,9 @@ You can find your SHA1 in a couple of different ways. The simplest is probably f
 Github is also pretty nice for finding commits. Either way, what you want is to find the SHA1 in question.
 
 ### Apply the commit using cherry-pick
-Now, apply the commit you just identified to your local ojs-stable-2_4 branch (see above for how to checkout a given version of the code into a local branch, if you haven't already).
+Now, apply the commit you just identified to your local pkp_ojs-stable-2_4 branch (see above for how to checkout a given version of the code into a local branch, if you haven't already).
 
-    $ git checkout ojs-stable-2_4
+    $ git checkout pkp_ojs-stable-2_4
     $ git cherry-pick d234ad062e27ac # you may have conflicts that need merging
 
 ### Test   
@@ -106,13 +106,13 @@ For example for the change described above:
     pkp_origin	git@github.com:pkp/ojs.git (fetch)
     pkp_origin	git@github.com:pkp/ojs.git (push)
 
-    $ git push origin ojs-stable-2_4   # push the 'ojs-stable-2_4' branch to 'origin'
+    $ git push origin pkp_ojs-stable-2_4   # push the 'pkp_ojs-stable-2_4' branch to 'origin'
     
 ## Issue a pull request to PKP
 
 Point a browser to the repo you just pushed to on github. For this example, the URL is [https://github.com/cdlib/eschol-ojs](https://github.com/cdlib/eschol-ojs). 
 
-Make sure you're on the correct branch, i.e. the one in which the change you want to submit is located (in this case, ojs-stable-2_4). There's a branch dropdown menu just above your repo name, top left.
+Make sure you're on the correct branch, i.e. the one in which the change you want to submit is located (in this case, pkp_ojs-stable-2_4). There's a branch dropdown menu just above your repo name, top left.
 
 Navigate to the commit in question. You can get there by clicking the "commits" tab, which will show you a log of commits for that branch. Find your commit and click on it.
 
