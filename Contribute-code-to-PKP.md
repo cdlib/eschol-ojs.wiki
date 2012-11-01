@@ -15,11 +15,13 @@ From within the ojs repository in a dev installation, list the current local bra
 If the version you want to switch to has already been checked out as a branch, great. Switch to it:
 
     $ git checkout pkp_ojs-stable-2_4
+    $ git pull   # pull down any new commits
 
 If the version you want has not yet been checked out as a local branch, then do that now:
 
-    $ git branch -a                                                # list all of the local and remote branches
-    $ git checkout -b pkp_ojs-stable-2_4 pkp-origin/ojs-stable-2_4     # for example
+    $ git branch -a                                                 # list all of the local and remote branches
+    $ git checkout -b pkp_ojs-stable-2_4 pkp-origin/ojs-stable-2_4  # for example
+    $ git pull                                                      # pull down any new commits
 
 OK, so now you have checked out a given version of the OJS code.
 
@@ -106,7 +108,8 @@ For example for the change described above:
     pkp_origin	git@github.com:pkp/ojs.git (fetch)
     pkp_origin	git@github.com:pkp/ojs.git (push)
 
-    $ git push origin pkp_ojs-stable-2_4   # push the 'pkp_ojs-stable-2_4' branch to 'origin'
+    $ git pull                             # pull down any new commits from pkp/ojs
+    $ git push origin pkp_ojs-stable-2_4   # push the 'pkp_ojs-stable-2_4' branch to 'origin' (cdlib/eschol-ojs)
     
 ## Issue a pull request to PKP
 
