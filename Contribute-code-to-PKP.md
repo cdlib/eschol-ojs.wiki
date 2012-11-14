@@ -19,9 +19,9 @@ If the version you want to switch to has already been checked out as a local bra
 
 If the version you want has not yet been checked out as a local branch, then do that now:
 
-    $ git branch -a                                                 # list all of the local and remote-tracking branches
+    $ git branch -a                                         # list all of the local and remote-tracking branches
     $ git checkout -b official24 pkp-origin/ojs-stable-2_4  # for example
-    $ git pull                                                      # pull down any new commits
+    $ git pull                                              # pull down any new commits
 
 OK, so now you have checked out a given version of the OJS code.
 
