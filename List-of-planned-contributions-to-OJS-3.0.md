@@ -1,4 +1,3 @@
-
 Below is a list of changes we have made in eschol-ojs that we plan on contributing back to the official PKP codebase for release in OJS 3.0.
 
 ## Features
@@ -21,6 +20,7 @@ Below is a list of changes we have made in eschol-ojs that we plan on contributi
 * Display alert message instead of malformed address when author has no email
 * fix problems with revision number handling
 * fix copyedit workflow (allow editor to mark author step as complete)
+* fix proofreading workflow (allow editor to mark author step as complete)
 
 ## Notes
 We did a lot of other work around importing data from bepress, but this is obviously not a candidate for contribution.
