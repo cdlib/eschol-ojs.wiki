@@ -120,7 +120,7 @@ Work, work, work in your branch.
 
 ## 2.4 Merge your changes into the main branch
 
-When you're satisfied with the results and are ready to put your work back into the mainline, do this:
+When you're satisfied with the results on DEV (as in step 2.3) and are ready to put your work back into the mainline, do this:
 
     git checkout eschol_prod
     git pull
