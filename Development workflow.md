@@ -3,12 +3,12 @@ from the [official git site](http://git-scm.com/)  were pretty good for learning
 
 Recommended resource for clarifying and solidifying your understanding of git: Mark Lodato's [Visual Git Reference](http://marklodato.github.com/visual-git-guide/index-en.html).
 
-# Workflow for small changes
+# 1. Workflow for small changes
 You will make small changes (i.e., changes that you make over the course of a day rather than those
 that will be in development for > 1-2 days) in the eschol_prod branch, which is the default branch for our
 OJS instance (as opposed to the official PKP OJS repo from which our repo is branched.)
 
-## Make your changes locally
+## 1.1 Make your changes locally
 Check that you're on the the eschol_prod branch on your local machine:
 		
     git branch  		# make sure this is 'eschol_prod'
@@ -35,7 +35,7 @@ Check the logs on github
 
 Then cd to ../eschol_ojs and do a commit, pull and push from there.
 
-## push your change to github
+## 1.2 push your change to github
 ### remember to push any changes to the submodule ../lib/pkp first!
 
 Commit your change and push it to github by executing the following:
@@ -58,7 +58,7 @@ n the "base" (i.e. eschol-ojs) module and the submodule that allows that allows 
 i entry on [How to deal with the /lib/pkp submodule entry when committing changes ](http://pkp.sfu.ca/wiki/index.ph/Frequent_git_use_cases#How_to_deal_with_the_
 .2Flib.2Fpkp_submodule_entry_when_committing_changes) 
 
-##pull your change to the submit machines
+## 1.3 pull your change to the submit machines
 Go to the ojs repository on the submit-dev machine.
 	
     cd apache/htdocs/ojs
@@ -83,11 +83,11 @@ When you're sure you're ready for your changes to appear on the live site, repea
 
 Now dev, stage and production should all be in sync with the eschol-ojs repo (eschol_prod branch) on github.
 
-# Workflow for bigger changes
+# 2. Workflow for bigger changes
 This is the same as for smaller changes except that you'll create a development branch and then merge
 your changes into the eschol_prod branch when you're ready.
 
-## Make your changes in a local branch
+## 2.1 Make your changes in a local branch
 Start a new branch:
 
     git branch  		# make sure this is 'eschol_prod'
@@ -109,16 +109,16 @@ Work, work, work in your branch.
     git add
     git commit
 
-## Push your branch to github
+## 2.2 Push your branch to github
 
     git push origin yourBranch  # "origin" is the name of our repository on github
 
-## Checkout your branch on dev
+## 2.3 Checkout your branch on dev
 
     git pull                    # this should pull in yourBranch along with any other updates
     git checkout yourBranch     # switch to yourBranch. Changes can now be demoed and tested on the dev machine
 
-## Merge your changes into the main branch
+## 2.4 Merge your changes into the main branch
 
 When you're satisfied with the results and are ready to put your work back into the mainline, do this:
 
