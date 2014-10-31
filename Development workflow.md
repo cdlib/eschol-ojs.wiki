@@ -125,8 +125,11 @@ When you're satisfied with the results on DEV (as in step 2.3) and are ready to 
     git checkout eschol_prod
     git pull
     git merge yourNewBranch
+    git push
 
-Assuming there are no conflicts, your work is now in the main branch. (No commit is necessary, as git merge does it for you). To get your work onto the servers, go to "push your change to github" above, as you would with regular local changes.
+Assuming there are no conflicts, your work is now in the main branch. (No commit is necessary, as git merge does it for you). 
+
+To get your work onto the servers, do a "git pull" of the eschol_prod branch on each server. 
 
 You can also continue developing in your branch, and then repeat the above procedure with the next batch of changes.
 
