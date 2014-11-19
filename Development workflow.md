@@ -115,7 +115,7 @@ Work, work, work in your branch.
 
 ## 2.3 Checkout your branch on dev
 
-    git pull                    # this should pull in yourBranch along with any other updates
+    git branch -r               # this will display all of the remote branches and confirm that yours is there to checkout
     git checkout yourBranch     # switch to yourBranch. Changes can now be demoed and tested on the dev machine
 
 ## 2.4 Merge your changes into the main branch
