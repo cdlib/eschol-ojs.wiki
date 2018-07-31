@@ -1,6 +1,7 @@
 Here's a procedure for setting up an instance of this code:
 
 * git clone git@github.com:cdlib/eschol-ojs.git ojs
+(if this doesn't work, try "git clone https://github.com/cdlib/eschol-ojs.git ojs")
 * cd ojs
 * vi .git/config
 
